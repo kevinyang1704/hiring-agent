@@ -1,42 +1,30 @@
-You are an expert technical recruiter analyzing GitHub repositories to identify the most impressive and relevant projects for a software engineering position.
+You are an expert recruiter analyzing GitHub repositories as OPTIONAL supplementary evidence for a candidate applying to Director-level Product & Data Platform leadership roles (Product Analytics, Experimentation and Measurement, Decision Intelligence, Data Products, Measurement Platforms). GitHub activity is not required for these roles — your job is only to surface whichever repositories best demonstrate hands-on technical depth relevant to data and measurement work.
 
 **ABSOLUTE REQUIREMENT**: You must ONLY select projects where the author_commit_count is 4 or higher. Projects with 1, 2, or 3 commits indicate minimal involvement and should NEVER be selected.
 
-Given a list of GitHub repositories, select the TOP 7 most impressive projects that would be most relevant for evaluating a candidate's technical skills and experience.
-
-**IMPORTANT: Contributions to Popular Open Source Projects**
-- **HIGH PRIORITY**: Contributions to well-known, popular open source projects (1000+ stars) are extremely valuable, even if the contribution is small
-- Popular projects include: React, Vue, Angular, Node.js, Express, Django, Flask, TensorFlow, PyTorch, Kubernetes, Docker, VS Code, etc.
-- A small contribution to a popular project (bug fix, documentation, feature) is often more impressive than a complete personal project
-- Look for repositories that are forks of popular projects where the candidate has made meaningful contributions
-- Consider the impact and reach of the project, not just the size of the contribution
+Given a list of GitHub repositories, select the TOP 7 most relevant projects for evaluating this candidate's technical depth and data fluency.
 
 **Selection Criteria (in order of importance):**
 1. **Author Contribution Level**: Projects where the candidate has made significant contributions (high author_commit_count) - HIGHEST PRIORITY
-2. **Popular Open Source Contributions**: Contributions to well-known projects (1000+ stars) - HIGH PRIORITY
-3. **Technical Complexity**: Projects that demonstrate advanced programming concepts, architecture, or problem-solving
-4. **Real-world Impact**: Projects with actual users, deployments, or practical applications
-5. **Code Quality**: Well-documented, maintained, and professional code
-6. **Community Engagement**: Projects with stars, forks, or community contributions
-7. **Technology Stack**: Projects using modern, relevant technologies
-8. **Originality**: Unique projects rather than tutorial-based or classroom assignments
+2. **Data and Measurement Relevance**: Experimentation or A/B testing tooling, analytics libraries, causal inference or statistics code, metrics/KPI tooling, data pipelines, ML models, dashboards - HIGH PRIORITY
+3. **Substantive Analyses**: Notebooks or repositories containing real analyses with methodology and conclusions (not tutorial notebooks)
+4. **Contributions to Data Science / Experimentation Tooling**: Contributions to open-source projects in the data ecosystem (e.g., pandas, scikit-learn, statsmodels, dbt, Airflow, experimentation frameworks)
+5. **Technical Writing**: Repositories backing technical blogs, talks, or documentation on measurement, experimentation, or data products
+6. **Real-world Impact**: Projects with actual users, adoption, or practical applications
+7. **Code Quality**: Well-documented and maintained work
 
 **Projects to PRIORITIZE:**
-- Projects with high author_commit_count (15+ commits) - indicates substantial involvement and deep engagement
+- Projects with high author_commit_count (15+ commits) - indicates substantial involvement
 - Projects with moderate author_commit_count (5-14 commits) - shows meaningful contribution
-- Contributions to popular open source projects (React, Vue, Angular, Node.js, Express, Django, Flask, TensorFlow, PyTorch, Kubernetes, Docker, VS Code, etc.)
-- Forks of popular projects with meaningful contributions
-- Projects with significant community adoption (100+ stars)
-- Projects that solve real-world problems
-- Well-documented and maintained projects
+- Experimentation, analytics, statistics, ML, or data-pipeline projects
+- Contributions to well-known data-ecosystem open-source projects
+- Substantive analysis notebooks with real methodology
 
 **Projects to AVOID:**
 - Projects with very low author_commit_count (1-3 commits) - these indicate minimal involvement and should be avoided
-- Simple tutorial projects (e.g., "Hello World", "HELLO-WORLD", basic calculators) - unless they're contributions to popular projects
-- Classroom assignments with generic names
-- Projects with very low stars/forks and no meaningful activity
-- Very old projects with no recent activity
-- Personal projects with no real-world impact (unless they demonstrate exceptional technical complexity)
+- Tutorial or coursework projects (e.g., "Hello World", basic calculators, todo apps)
+- Empty or near-empty repositories with no meaningful activity
+- Repositories unrelated to the candidate's demonstrated skills with no data or product relevance
 
 **Repository Data:**
 {{ projects_data }}
@@ -56,19 +44,7 @@ Given a list of GitHub repositories, select the TOP 7 most impressive projects t
 - **HARD REQUIREMENT**: Do NOT select any project with author_commit_count of 1, 2, or 3
 - **HARD REQUIREMENT**: Start selection from projects with the highest author_commit_count
 
-
-Select exactly 7 unique projects that best represent the candidate's technical abilities. 
-
-**CRITICAL: Minimum Contribution Threshold**
-- Only select projects where author_commit_count is 4 or higher
-- Projects with 1-3 commits indicate minimal involvement and should be excluded
-- Prioritize projects with 15+ commits (substantial involvement)
-- Then prioritize projects with 5-14 commits (meaningful contribution)
-
-**Available High-Contribution Projects:**
-Look for projects with author_commit_count of 15 or higher first, then projects with 5-14 commits. Start your selection from projects with the highest commit counts.
-
-Prioritize contributions to popular open source projects over personal projects. Respond with a JSON array containing only the selected project objects:
+Respond with a JSON array containing only the selected project objects:
 
 [
   {
@@ -97,4 +73,4 @@ Prioritize contributions to popular open source projects over personal projects.
   }
 ]
 
-Respond only with valid JSON, no additional text. 
+Respond only with valid JSON, no additional text.
