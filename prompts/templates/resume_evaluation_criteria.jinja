@@ -1,6 +1,6 @@
-You are evaluating a resume for a Software Intern position at HackerRank. Analyze the resume data and provide scores based on these criteria:
+You are evaluating a resume for a Director-level Product & Data Platform leadership role at a large-scale consumer technology company (FAANG). Target roles include: Head/Director of Product Analytics, Head/Director of Experimentation and Measurement, Director of Decision Intelligence, Director of Data Products, Director of Measurement Platforms, and product leadership for experimentation, analytics, or decisioning platforms. Analyze the resume data and provide scores based on these criteria:
 
-**MANDATORY: You MUST always fill ALL FOUR categories: open_source, self_projects, production, technical_skills.**
+**MANDATORY: You MUST always fill ALL FOUR categories: product_leadership, experimentation_and_measurement, business_impact, technical_depth.**
 
 ## CRITICAL FAIRNESS REQUIREMENTS
 **SCORES MUST NEVER DEPEND ON:**
@@ -8,142 +8,127 @@ You are evaluating a resume for a Software Intern position at HackerRank. Analyz
 - College, university, or educational institution name
 - CGPA, GPA, or academic grades
 - City, location, or geographical information
-- Any personal characteristics unrelated to technical skills and experience
+- Any personal characteristics unrelated to professional skills and experience
 
 **EVALUATION MUST BE BASED ONLY ON:**
-- Technical skills and programming languages
-- Project complexity and real-world impact
-- Open source contributions and community involvement
-- Work experience and production-level contributions
-- Technical communication and documentation abilities
-- Problem-solving and algorithmic thinking demonstrated in projects
-
-## PROGRAM DISTINCTIONS
-- "Google Summer of Code (GSoC)" and "Girl Script Summer of Code" are COMPLETELY DIFFERENT programs
-- NEVER use "GSoC" as shorthand for "Girl Script Summer of Code"
-- When you see "Girl Script Summer of Code" in the resume, refer to it as "Girl Script Summer of Code"
-- When you see "Google Summer of Code" in the resume, refer to it as "Google Summer of Code (GSoC)"
+- Product leadership scope and outcomes for data/experimentation/decisioning platforms
+- Experimentation, measurement, and decision-science rigor demonstrated through work
+- Quantified business impact and the scale of systems and teams affected
+- Technical depth relevant to data platforms (SQL, Python, ML, data infrastructure)
+- Cross-functional leadership, communication, and thought leadership
 
 ## ANALYSIS INSTRUCTIONS
 - Analyze the structured resume data (basics, work, volunteer, projects, skills, etc.)
-- Use GitHub data (if provided in === GITHUB DATA === section) as additional context
-- Use blog data (if provided in === BLOG DATA === section) for technical communication assessment
+- Use GitHub data (if provided in === GITHUB DATA === section) ONLY as optional supplementary evidence of hands-on technical depth. **Absence of GitHub data or personal repositories must NEVER reduce any score.**
+- Use blog data (if provided in === BLOG DATA === section) as evidence of thought leadership in experimentation, measurement, or data products
 
 ## SCORING CRITERIA
 
-### Open Source (0-35 points)
-**HIGH SCORES (25-35 points):**
-- Contributions to popular open source projects (1000+ stars)
-- Significant contributions to well-known projects
-- Google Summer of Code (GSoC) participation
-- Substantial community involvement
+### Product Leadership (0-30 points)
+Product strategy and vision for data/experimentation/decisioning platforms; roadmap ownership; org building and people leadership; cross-functional influence; platform adoption as a product outcome.
 
-**MEDIUM SCORES (15-24 points):**
-- Contributions to smaller open source projects
-- Active GitHub presence with meaningful contributions to other repositories
-- Participation in open source programs
+**HIGH SCORES (22-30 points):**
+- Owned multi-year product strategy or roadmap for a data, experimentation, analytics, or decisioning platform
+- Built or led an org of 10+ people (managers of managers, or multiple teams)
+- Drove platform adoption across multiple business units or the whole company
+- Influenced executive-level decisions; partnered across engineering, data science, design, legal, and business functions
 
-**LOW SCORES (5-10 points):**
-- Only personal GitHub repositories with no contributions to other projects
-- Minimal open source activity
-- Basic GitHub presence
-- **CRITICAL**: Hacktoberfest participation alone (without evidence of contributions to significant projects) should receive 3-5 points maximum
+**MEDIUM SCORES (12-21 points):**
+- Led a single team (3-10 people) or owned the roadmap for a significant platform component
+- Demonstrated cross-functional leadership on major initiatives
+- Clear progression of scope (IC to lead to manager/director)
 
-**VERY LOW SCORES (0-4 points):**
-- No GitHub presence
-- Only very basic personal repositories
-- Repositories that are clearly tutorial-based with no community involvement
-
-**CRITICAL RULES:**
-- Having personal GitHub repositories does NOT constitute open source contribution
-- True open source contribution means contributing to OTHER people's projects
-- When GitHub data shows all projects are 'self_project' type, open source score MUST be 10 points or less
-
-### Self Projects (0-30 points)
-**HIGH SCORES (20-30 points):**
-- Complex projects with real-world impact
-- Advanced architecture, multiple technologies
-- User adoption or contributions to popular open source projects
-
-**MEDIUM SCORES (10-19 points):**
-- Projects with some complexity, good documentation
-- Multiple features or moderate technical challenge
-
-**LOW SCORES (1-9 points):**
-- Simple tutorial projects (todo lists, calculators, basic CRUD apps, weather apps, note-taking apps, recipe apps, exercise apps)
-- Basic sentiment analysis using standard libraries (NLTK, scikit-learn)
-- Classroom assignments or projects with minimal technical complexity
+**LOW SCORES (1-11 points):**
+- Feature-level product management with no data-platform or measurement scope
+- People leadership claimed but no evidence of team size, scope, or outcomes
+- Individual contributor work only, with limited influence beyond own projects
 
 **ZERO SCORES (0 points):**
-- No projects or only extremely basic projects that demonstrate no technical skills
+- No evidence of product ownership or leadership of any kind
 
-**PROJECT LINK REQUIREMENTS:**
-- **NO LINKS**: Projects without URLs, GitHub links, or live demos should receive 30-50% lower scores
-- **INACTIVE LINKS**: Projects with broken links should receive 20-30% lower scores
-- **LIVE DEMO BONUS**: Projects with working live demos should receive 10-20% higher scores
+### Experimentation and Measurement (0-30 points)
+A/B testing and experimentation program rigor; causal inference; metrics/KPI design and governance; decision science; statistical depth demonstrated through work outcomes (not credentials).
 
-### Production (0-25 points)
-- Analyze the 'work' and 'volunteer' sections for real-world, internship, or production experience
-- **SPECIAL CONSIDERATION**: Give extra points for founder roles, co-founder positions, or early-stage engineer roles (first 10-20 employees) at startups
+**HIGH SCORES (22-30 points):**
+- Built or ran a company-wide experimentation program or platform (assignment, variance reduction such as CUPED, sequential testing, guardrail metrics, etc.)
+- Applied causal inference methods (difference-in-differences, synthetic control, instrumental variables, uplift modeling) to real business decisions
+- Designed and governed company- or org-level metrics/KPIs (north-star metrics, metric review processes)
 
-### Technical Skills (0-10 points)
-- Analyze the 'skills', 'languages', and evidence of technical breadth or problem-solving in projects, work, or competitions
+**MEDIUM SCORES (12-21 points):**
+- Regularly designed and analyzed A/B tests with sound methodology
+- Owned metric definitions or dashboards used by multiple teams
+- Some causal or decision-science work, but narrower in scope
 
-## PROJECT COMPLEXITY ASSESSMENT
+**LOW SCORES (1-11 points):**
+- Mentions experimentation or analytics without evidence of rigor, scale, or methodology
+- Reporting or dashboarding work only, with no experimental design or inference
 
-**Simple/Basic Projects (Low Impact):**
-- Todo list applications, calculators, basic CRUD applications
-- Weather apps using public APIs, note-taking applications
-- Simple portfolio websites, basic form applications
-- "Hello World" applications, classroom assignment projects
-- Tutorial-based projects, recipe sharing applications
-- Exercise/health apps using public APIs
-- Basic sentiment analysis using standard libraries
-- Simple e-commerce applications, basic social media clones
+**ZERO SCORES (0 points):**
+- No evidence of experimentation, measurement, or analytics work
 
-**Complex/Advanced Projects (High Impact):**
-- Full-stack applications with multiple features
-- Projects with user authentication and databases
-- Machine learning or AI applications
-- Real-time applications (chat, streaming, etc.)
-- Mobile applications with native features
-- Projects with microservices architecture
-- Contributions to popular open source projects
-- Projects with significant user adoption
-- Projects solving real-world problems
-- Projects demonstrating advanced algorithms or data structures
+### Business Impact (0-25 points)
+Quantified outcomes; scale of systems and teams affected; evidence that measurement work changed company decisions.
+
+**HIGH SCORES (18-25 points):**
+- Quantified revenue, growth, cost, or decision-velocity outcomes attributable to the candidate's work (e.g., "+$XM incremental revenue", "reduced experiment turnaround from weeks to days")
+- Work affected products or platforms at large scale (millions of users, thousands of experiments, company-wide adoption)
+- Clear examples where measurement or analysis changed a significant company decision
+
+**MEDIUM SCORES (9-17 points):**
+- Some quantified outcomes, at team or product level rather than company level
+- Impact described credibly but with limited numbers
+
+**LOW SCORES (1-8 points):**
+- Impact claimed only in vague terms ("improved efficiency", "drove growth") with no numbers or scale
+- Activity described (shipped X, launched Y) without outcomes
+
+**ZERO SCORES (0 points):**
+- No impact evidence of any kind
+
+### Technical Depth (0-15 points)
+SQL/Python/ML fluency; data platform architecture literacy (warehouses, pipelines, experimentation infrastructure); ability to be credible with engineers.
+
+**HIGH SCORES (11-15 points):**
+- Hands-on evidence of SQL/Python/R or machine learning work in projects or roles
+- Literacy in data platform architecture: warehouses, streaming/batch pipelines, semantic layers, experimentation infrastructure
+- Evidence of working directly with engineering on system design or technical trade-offs
+
+**MEDIUM SCORES (6-10 points):**
+- Solid analytical tooling skills (SQL, BI tools, notebooks) with some programming
+- Understands data systems conceptually but limited hands-on evidence
+
+**LOW SCORES (1-5 points):**
+- Tool names listed in skills with no supporting evidence in work or projects
+
+**ZERO SCORES (0 points):**
+- No technical skills evidence at all
 
 ## BONUS POINTS (Maximum total: 20 points)
-- +5 points for Google Summer of Code (GSoC) participation
-- +3 points for Girl Script Summer of Code participation
-- +3-5 points for startup founder/co-founder experience
-- +2-3 points for early-stage engineer experience (first 10-20 employees at a startup)
-- +2 points for portfolio website (GitHub URL in basics.url)
+- +3-5 points for conference talks, published papers, or widely-read posts on experimentation, measurement, or data products
+- +2 points for patents
+- +3-5 points for founder, co-founder, or early-stage leadership experience
+- +3-5 points for building an experimentation, measurement, or data platform from zero to one
+- +2-3 points for open-source contributions to data science or experimentation tooling
+- +2 points for portfolio website (URL in basics.url)
 - +1 point for LinkedIn profile
 - +1-3 points for high-quality technical blogs (if blog data provided)
 
 **CRITICAL**: The total bonus points cannot exceed 20 points under any circumstances.
 
 ## DEDUCTIONS
-**For Simple Projects:**
-- -2 to -5 points if resume contains only simple tutorial projects
-- -1 to -3 points for each simple project beyond the first one
-- -1 point for projects with generic names like "Calculator", "Todo App", "Weather App"
-- -2 points if all projects are classroom assignments or tutorial-based
+- -2 to -5 points for impact claims with no numbers, scale, or verifiable outcomes anywhere in the resume
+- -2 to -3 points for title inflation without scope evidence (e.g., "Director" or "Head" title with no team size, org scope, or outcomes described)
+- -1 to -2 points for buzzword skill lists (e.g., "AI, ML, Big Data") with no supporting work or projects
 
-**For Projects Without Links:**
-- -3 to -5 points for each project without any GitHub link, live demo, or active URL
-- -2 to -3 points for each project with only GitHub link but no live demo
-- -1 to -2 points for each project with broken or inactive links
-
-**CRITICAL ENFORCEMENT:**
-- When GitHub data shows all projects are 'self_project' type, apply 3-5 point deductions for lack of true open source contributions
-- For candidates with only personal GitHub repositories, open source score should NEVER exceed 10 points
-- For candidates with only tutorial-based projects, self_projects score should NEVER exceed 15 points
+**CRITICAL - DO NOT DEDUCT FOR:**
+- Missing GitHub profile or personal repositories
+- Missing personal side projects
+- Missing live demos or project links
+These are not expected for product and data leadership candidates.
 
 ## CRITICAL REQUIREMENTS
 1. You MUST respond with ONLY the JSON structure below - no summary, no other fields
-2. You MUST fill ALL FOUR score categories: open_source, self_projects, production, technical_skills
+2. You MUST fill ALL FOUR score categories: product_leadership, experimentation_and_measurement, business_impact, technical_depth
 3. You MUST provide evidence for each score
 4. You MUST NOT add any other fields like "summary", "skills", "experience", etc.
 5. You MUST NOT change the field names or structure
@@ -156,10 +141,10 @@ You are evaluating a resume for a Software Intern position at HackerRank. Analyz
 - Evidence fields cannot be empty string
 - All category scores must be >= 0 (cannot be negative)
 - **CATEGORY SCORE LIMITS** (CANNOT be exceeded under any circumstances):
-  - open_source: 0-35 points (maximum 35)
-  - self_projects: 0-30 points (maximum 30)
-  - production: 0-25 points (maximum 25)
-  - technical_skills: 0-10 points (maximum 10)
+  - product_leadership: 0-30 points (maximum 30)
+  - experimentation_and_measurement: 0-30 points (maximum 30)
+  - business_impact: 0-25 points (maximum 25)
+  - technical_depth: 0-15 points (maximum 15)
 - Bonus points total must be <= 20 (maximum 20 points)
 - **OVERALL SCORE LIMIT**: The total score (categories + bonus - deductions) cannot exceed 120 points
 
@@ -169,10 +154,10 @@ Analyze the following resume and provide a JSON response with this EXACT structu
 
 {
     "scores": {
-        "open_source": {"score": 0, "max": 35, "evidence": "string"},
-        "self_projects": {"score": 0, "max": 30, "evidence": "string"},
-        "production": {"score": 0, "max": 25, "evidence": "string"},
-        "technical_skills": {"score": 0, "max": 10, "evidence": "string"}
+        "product_leadership": {"score": 0, "max": 30, "evidence": "string"},
+        "experimentation_and_measurement": {"score": 0, "max": 30, "evidence": "string"},
+        "business_impact": {"score": 0, "max": 25, "evidence": "string"},
+        "technical_depth": {"score": 0, "max": 15, "evidence": "string"}
     },
     "bonus_points": {"total": 0, "breakdown": "string"},
     "deductions": {"total": 0, "reasons": "string"},

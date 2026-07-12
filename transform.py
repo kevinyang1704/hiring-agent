@@ -673,42 +673,46 @@ def transform_evaluation_response(
     if evaluation and hasattr(evaluation, "scores"):
         scores = evaluation.scores
 
-        csv_row["open_source_score"] = scores.open_source.score
-        csv_row["open_source_max"] = scores.open_source.max
+        csv_row["product_leadership_score"] = scores.product_leadership.score
+        csv_row["product_leadership_max"] = scores.product_leadership.max
 
-        csv_row["self_projects_score"] = scores.self_projects.score
-        csv_row["self_projects_max"] = scores.self_projects.max
+        csv_row["experimentation_and_measurement_score"] = (
+            scores.experimentation_and_measurement.score
+        )
+        csv_row["experimentation_and_measurement_max"] = (
+            scores.experimentation_and_measurement.max
+        )
 
-        csv_row["production_score"] = scores.production.score
-        csv_row["production_max"] = scores.production.max
+        csv_row["business_impact_score"] = scores.business_impact.score
+        csv_row["business_impact_max"] = scores.business_impact.max
 
-        csv_row["technical_skills_score"] = scores.technical_skills.score
-        csv_row["technical_skills_max"] = scores.technical_skills.max
+        csv_row["technical_depth_score"] = scores.technical_depth.score
+        csv_row["technical_depth_max"] = scores.technical_depth.max
 
         total_score = (
-            scores.open_source.score
-            + scores.self_projects.score
-            + scores.production.score
-            + scores.technical_skills.score
+            scores.product_leadership.score
+            + scores.experimentation_and_measurement.score
+            + scores.business_impact.score
+            + scores.technical_depth.score
         )
         total_max = (
-            scores.open_source.max
-            + scores.self_projects.max
-            + scores.production.max
-            + scores.technical_skills.max
+            scores.product_leadership.max
+            + scores.experimentation_and_measurement.max
+            + scores.business_impact.max
+            + scores.technical_depth.max
         )
 
         csv_row["total_score"] = total_score
         csv_row["total_max"] = total_max
     else:
-        csv_row["open_source_score"] = "N/A"
-        csv_row["open_source_max"] = "N/A"
-        csv_row["self_projects_score"] = "N/A"
-        csv_row["self_projects_max"] = "N/A"
-        csv_row["production_score"] = "N/A"
-        csv_row["production_max"] = "N/A"
-        csv_row["technical_skills_score"] = "N/A"
-        csv_row["technical_skills_max"] = "N/A"
+        csv_row["product_leadership_score"] = "N/A"
+        csv_row["product_leadership_max"] = "N/A"
+        csv_row["experimentation_and_measurement_score"] = "N/A"
+        csv_row["experimentation_and_measurement_max"] = "N/A"
+        csv_row["business_impact_score"] = "N/A"
+        csv_row["business_impact_max"] = "N/A"
+        csv_row["technical_depth_score"] = "N/A"
+        csv_row["technical_depth_max"] = "N/A"
         csv_row["total_score"] = "N/A"
         csv_row["total_max"] = "N/A"
 
